@@ -1,0 +1,218 @@
+{
+  "scene_id": "0043",
+  "device": "cuda:0",
+  "wavelength_nm": 524.9,
+  "slm_resolution": [
+    1080,
+    1920
+  ],
+  "roi_resolution": [
+    880,
+    1600
+  ],
+  "prop_dist_m": 0.1,
+  "prop_dists_from_wrp_mm": [
+    0.0,
+    0.7,
+    1.4,
+    2.1,
+    2.8,
+    3.5,
+    4.2,
+    4.8999999999999995
+  ],
+  "checkpoint": "FlyingThings3Dg-unetasmunet-0.0001-CNNpropCNN-1080_1920-880_1600-8_target_planes-in-focus-loss_epoch_60.pth",
+  "holonet_inference_s": 0.813,
+  "holonet_peak_vram_mb": 1387.9,
+  "dpac_runtime_s": 0.826,
+  "results": {
+    "holonet_f1": {
+      "aif_psnr_db": 17.31,
+      "aif_ssim": 0.2041,
+      "optimal_gain": 0.3418,
+      "per_plane": [
+        {
+          "plane_idx": 0,
+          "mask_area_frac": 0.0257,
+          "masked_psnr_db": 14.67
+        },
+        {
+          "plane_idx": 1,
+          "mask_area_frac": 0.2967,
+          "masked_psnr_db": 16.45
+        },
+        {
+          "plane_idx": 2,
+          "mask_area_frac": 0.2442,
+          "masked_psnr_db": 18.38
+        },
+        {
+          "plane_idx": 3,
+          "mask_area_frac": 0.2489,
+          "masked_psnr_db": 17.18
+        },
+        {
+          "plane_idx": 4,
+          "mask_area_frac": 0.1595,
+          "masked_psnr_db": 18.65
+        },
+        {
+          "plane_idx": 5,
+          "mask_area_frac": 0.0032,
+          "masked_psnr_db": 17.08
+        },
+        {
+          "plane_idx": 6,
+          "mask_area_frac": 0.0123,
+          "masked_psnr_db": 16.61
+        },
+        {
+          "plane_idx": 7,
+          "mask_area_frac": 0.0096,
+          "masked_psnr_db": 17.23
+        }
+      ]
+    },
+    "holonet_f05": {
+      "aif_psnr_db": 20.37,
+      "aif_ssim": 0.3651,
+      "optimal_gain": 0.4304,
+      "per_plane": [
+        {
+          "plane_idx": 0,
+          "mask_area_frac": 0.0257,
+          "masked_psnr_db": 17.83
+        },
+        {
+          "plane_idx": 1,
+          "mask_area_frac": 0.2967,
+          "masked_psnr_db": 20.06
+        },
+        {
+          "plane_idx": 2,
+          "mask_area_frac": 0.2442,
+          "masked_psnr_db": 20.32
+        },
+        {
+          "plane_idx": 3,
+          "mask_area_frac": 0.2489,
+          "masked_psnr_db": 20.6
+        },
+        {
+          "plane_idx": 4,
+          "mask_area_frac": 0.1595,
+          "masked_psnr_db": 21.63
+        },
+        {
+          "plane_idx": 5,
+          "mask_area_frac": 0.0032,
+          "masked_psnr_db": 18.74
+        },
+        {
+          "plane_idx": 6,
+          "mask_area_frac": 0.0123,
+          "masked_psnr_db": 19.73
+        },
+        {
+          "plane_idx": 7,
+          "mask_area_frac": 0.0096,
+          "masked_psnr_db": 19.09
+        }
+      ]
+    },
+    "dpac_f1": {
+      "aif_psnr_db": 15.54,
+      "aif_ssim": 0.1958,
+      "optimal_gain": 0.3779,
+      "per_plane": [
+        {
+          "plane_idx": 0,
+          "mask_area_frac": 0.0257,
+          "masked_psnr_db": 11.79
+        },
+        {
+          "plane_idx": 1,
+          "mask_area_frac": 0.2967,
+          "masked_psnr_db": 15.91
+        },
+        {
+          "plane_idx": 2,
+          "mask_area_frac": 0.2442,
+          "masked_psnr_db": 16.43
+        },
+        {
+          "plane_idx": 3,
+          "mask_area_frac": 0.2489,
+          "masked_psnr_db": 15.19
+        },
+        {
+          "plane_idx": 4,
+          "mask_area_frac": 0.1595,
+          "masked_psnr_db": 16.21
+        },
+        {
+          "plane_idx": 5,
+          "mask_area_frac": 0.0032,
+          "masked_psnr_db": 12.76
+        },
+        {
+          "plane_idx": 6,
+          "mask_area_frac": 0.0123,
+          "masked_psnr_db": 11.65
+        },
+        {
+          "plane_idx": 7,
+          "mask_area_frac": 0.0096,
+          "masked_psnr_db": 11.44
+        }
+      ]
+    },
+    "dpac_f05": {
+      "aif_psnr_db": 24.16,
+      "aif_ssim": 0.4901,
+      "optimal_gain": 1.0233,
+      "per_plane": [
+        {
+          "plane_idx": 0,
+          "mask_area_frac": 0.0257,
+          "masked_psnr_db": 21.35
+        },
+        {
+          "plane_idx": 1,
+          "mask_area_frac": 0.2967,
+          "masked_psnr_db": 24.73
+        },
+        {
+          "plane_idx": 2,
+          "mask_area_frac": 0.2442,
+          "masked_psnr_db": 24.27
+        },
+        {
+          "plane_idx": 3,
+          "mask_area_frac": 0.2489,
+          "masked_psnr_db": 24.75
+        },
+        {
+          "plane_idx": 4,
+          "mask_area_frac": 0.1595,
+          "masked_psnr_db": 23.39
+        },
+        {
+          "plane_idx": 5,
+          "mask_area_frac": 0.0032,
+          "masked_psnr_db": 20.15
+        },
+        {
+          "plane_idx": 6,
+          "mask_area_frac": 0.0123,
+          "masked_psnr_db": 22.05
+        },
+        {
+          "plane_idx": 7,
+          "mask_area_frac": 0.0096,
+          "masked_psnr_db": 21.72
+        }
+      ]
+    }
+  }
+}
